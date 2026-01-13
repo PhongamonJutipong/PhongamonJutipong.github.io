@@ -1,0 +1,14 @@
+/* Custom styles if needed, mostly handled by Tailwind */
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background-color: #111827; /* neutral-900 */
+    color: #ffffff;
+}
+
+/* Ensure icons are aligned properly */
+.lucide {
+    vertical-align: middle;
+}

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phongamon Jutipong | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Phongamon Jutipong, a Full Stack Developer based in Thailand.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .clip-text-image {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(to right, #000, #333);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neutral: {
+                            50: '#f9fafb',
+                            100: '#f3f4f6',
+                            800: '#1f2937',
+                            900: '#111827',
+                            950: '#030712',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-neutral-900 antialiased selection:bg-neutral-900 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-neutral-100 transition-all duration-300" id="navbar">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight">PJ.</a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-neutral-500 transition-colors">About</a>
+                <a href="#experience" class="hover:text-neutral-500 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-neutral-500 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-neutral-500 transition-colors">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden p-2" id="mobile-menu-btn" aria-label="Toggle menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white border-b border-neutral-100 absolute w-full" id="mobile-menu">
+            <div class="px-6 py-4 flex flex-col space-y-4 text-sm font-medium">
+                <a href="#about" class="block hover:text-neutral-500">About</a>
+                <a href="#experience" class="block hover:text-neutral-500">Experience</a>
+                <a href="#projects" class="block hover:text-neutral-500">Projects</a>
+                <a href="#contact" class="block hover:text-neutral-500">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="space-y-4">
+                    <p class="text-lg text-neutral-500 font-medium">Hello, I'm</p>
+                    <h1 class="text-5xl md:text-7xl font-bold tracking-tighter leading-tight">
+                        Phongamon<br>Jutipong
+                    </h1>
+                    <p class="text-xl md:text-2xl text-neutral-600 max-w-lg">
+                        Aspiring <span class="text-black font-semibold">Full Stack Developer</span> blending secure code with clean design.
+                    </p>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <a href="#projects" class="px-8 py-3 bg-neutral-900 text-white font-medium rounded-full hover:bg-neutral-800 transition-colors">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="px-8 py-3 border border-neutral-200 font-medium rounded-full hover:border-neutral-900 transition-colors">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-6 text-neutral-500 pt-4">
+                    <a href="https://github.com/PhongamonJutipong" target="_blank" class="hover:text-black transition-colors">
+                        <i data-lucide="github" class="w-6 h-6"></i>
+                    </a>
+                    <a href="mailto:phongamon.j@gmail.com" class="hover:text-black transition-colors">
+                        <i data-lucide="mail" class="w-6 h-6"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Abstract Hero Visual -->
+            <div class="hidden md:flex justify-center">
+                <div class="relative w-80 h-80 bg-neutral-100 rounded-full flex items-center justify-center overflow-hidden">
+                    <div class="absolute inset-0 grid grid-cols-6 grid-rows-6 gap-1 opacity-10">
+                        <div class="bg-black col-span-1 row-span-1"></div>
+                        <!-- Simple geometric pattern -->
+                        <div class="bg-black col-span-2 row-span-2 col-start-2 row-start-2"></div>
+                        <div class="bg-black col-span-1 row-span-3 col-start-5 row-start-2"></div>
+                    </div>
+                    <span class="font-bold text-6xl tracking-tighter text-neutral-300">PJ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section id="about" class="py-24 bg-neutral-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- About Content -->
+                <div class="space-y-6">
+                    <h2 class="text-3xl font-bold tracking-tight">About Me</h2>
+                    <div class="prose text-neutral-600">
+                        <p>
+                            I am a third-year Computer Science student at RMUTT with a strong passion for Full Stack Development and Cybersecurity. 
+                            My journey involves building secure, efficient web applications and participating in national competitions like Thailand Cyber Top Talent 2025.
+                        </p>
+                        <p>
+                            I bridge the gap between backend logic and frontend aesthetics, ensuring that every application I build is not only functional but also secure and user-friendly.
+                        </p>
+                    </div>
+
+                    <div class="pt-6">
+                        <h3 class="text-lg font-bold mb-4">Education</h3>
+                        <div class="space-y-6 border-l-2 border-neutral-200 pl-6 relative">
+                            <div class="relative">
+                                <div class="absolute -left-[29px] top-1.5 w-3 h-3 bg-neutral-900 rounded-full"></div>
+                                <h4 class="font-semibold text-neutral-900">B.Sc.Tech. Computer Science</h4>
+                                <p class="text-sm text-neutral-500">RMUTT • 2023 - Present</p>
+                                <p class="text-sm font-medium mt-1">GPA: 3.75</p>
+                            </div>
+                            <div class="relative">
+                                <div class="absolute -left-[29px] top-1.5 w-3 h-3 bg-neutral-300 rounded-full"></div>
+                                <h4 class="font-semibold text-neutral-900">Upper Secondary</h4>
+                                <p class="text-sm text-neutral-500">Kannasootsuksalai School • 2020 - 2022</p>
+                                <p class="text-sm font-medium mt-1">GPA: 3.53</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills -->
+                <div class="space-y-8">
+                    <h2 class="text-3xl font-bold tracking-tight">Technical Skills</h2>
+                    
+                    <div class="space-y-4">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-neutral-400">Languages</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Java</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Python</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">C++</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">TypeScript</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">JavaScript</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">SQL</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Dart</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">HTML/CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-neutral-400">Frameworks & Tools</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Angular</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Flutter</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Figma</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Git/GitHub</span>
+                            <span class="px-3 py-1 bg-white border border-neutral-200 rounded text-sm">Linux (Kali/Ubuntu)</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-neutral-400">Soft Skills</h3>
+                        <ul class="grid grid-cols-2 gap-2 text-sm text-neutral-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-neutral-400"></i> Communication</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-neutral-400"></i> Problem-Solving</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-neutral-400"></i> Teamwork</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-neutral-400"></i> Adaptability</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div class="space-y-2">
+                    <h2 class="text-3xl font-bold tracking-tight">Experience & Projects</h2>
+                    <p class="text-neutral-500">Recent work and competitions</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-all hover:shadow-lg bg-white">
+                    <div class="h-10 w-10 bg-neutral-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Digital Asset Marketplace</h3>
+                    <p class="text-neutral-500 text-sm mb-4">An e-commerce platform for digital goods featuring secure transactions and user management.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">PHP</span>
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">SQL</span>
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">HTML/CSS</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-all hover:shadow-lg bg-white">
+                    <div class="h-10 w-10 bg-neutral-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        <i data-lucide="wallet" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Finance Management System</h3>
+                    <p class="text-neutral-500 text-sm mb-4">Personal finance application for tracking income, expenses, and budget planning.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">Angular</span>
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">TypeScript</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-all hover:shadow-lg bg-white">
+                    <div class="h-10 w-10 bg-neutral-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        <i data-lucide="layout" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Plandest</h3>
+                    <p class="text-neutral-500 text-sm mb-4">UX/UI Design for a comprehensive schedule management application.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">Figma</span>
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">UI/UX</span>
+                    </div>
+                </div>
+
+                <!-- Experience 1 -->
+                <div class="group border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-all hover:shadow-lg bg-white">
+                    <div class="h-10 w-10 bg-neutral-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        <i data-lucide="shield" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Thailand Cyber Top Talent</h3>
+                    <p class="text-neutral-500 text-sm mb-4">Competed in the 2025 National Cybersecurity Competition, demonstrating skills in defense and analysis.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">Cybersecurity</span>
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">Competition</span>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="group border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-all hover:shadow-lg bg-white">
+                    <div class="h-10 w-10 bg-neutral-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        <i data-lucide="users" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">NextGen Coding & Electronics</h3>
+                    <p class="text-neutral-500 text-sm mb-4">Mentor and instructor for the RMUTT Science Outreach program (2025).</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">Teaching</span>
+                        <span class="text-xs font-medium bg-neutral-100 px-2 py-1 rounded">Mentorship</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-neutral-900 text-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-8">Let's Work Together</h2>
+            <p class="text-neutral-400 mb-12 text-lg">
+                I'm currently available for Full Stack Developer positions. 
+                Whether you have a question or just want to say hi, I'll try my best to get back to you!
+            </p>
+            
+            <div class="grid md:grid-cols-2 gap-6 mb-12 text-left max-w-lg mx-auto">
+                <a href="mailto:phongamon.j@gmail.com" class="flex items-center gap-4 p-4 border border-neutral-700 rounded-lg hover:bg-neutral-800 transition-colors">
+                    <div class="bg-neutral-800 p-2 rounded-full">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-neutral-400">Email</p>
+                        <p class="font-medium">phongamon.j@gmail.com</p>
+                    </div>
+                </a>
+                
+                <a href="tel:0653756460" class="flex items-center gap-4 p-4 border border-neutral-700 rounded-lg hover:bg-neutral-800 transition-colors">
+                    <div class="bg-neutral-800 p-2 rounded-full">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-neutral-400">Phone</p>
+                        <p class="font-medium">065-3756460</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="flex justify-center gap-6">
+                <a href="https://github.com/PhongamonJutipong" class="text-neutral-400 hover:text-white transition-colors">
+                    <i data-lucide="github" class="w-6 h-6"></i>
+                </a>
+            </div>
+
+            <div class="mt-20 pt-8 border-t border-neutral-800 text-neutral-500 text-sm">
+                <p>&copy; 2026 Phongamon Jutipong. All rights reserved.</p>
+                <p class="mt-2">Ayutthaya, Thailand</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+
+<script>
+/**
+ * Iframe 元素高亮注入脚本
+ * 需要在目标网站中引入此脚本来支持跨域 iframe 高亮功能
+ *
+ * 使用方法：
+ * 1. 将此脚本添加到目标网站的 HTML 中
+ * 2. 或通过浏览器扩展、用户脚本等方式注入
+ */
+
+(function () {
+  "use strict";
+
+  // 检查是否在 iframe 中
+  if (window.self === window.top) {
+    return; // 不在 iframe 中，不执行
+  }
+
+  // 检查是否已经初始化过
+  if (window.__iframeHighlightInitialized) {
+    return;
+  }
+  window.__iframeHighlightInitialized = true;
+  console.log("Iframe 高亮脚本已加载");
+
+  // 创建高亮覆盖层
+  var overlay = document.createElement("div");
+  overlay.id = "iframe-highlight-overlay";
+  overlay.style.cssText = "\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100vw;\n    height: 100vh;\n    pointer-events: none;\n    z-index: 999999;\n    overflow: hidden;\n  ";
+
+  // 创建悬停高亮框（虚线边框）
+  var highlightBox = document.createElement("div");
+  highlightBox.id = "iframe-highlight-box";
+  highlightBox.style.cssText = "\n    position: absolute;\n    border: 2px dashed #007AFF;\n    background: rgba(0, 122, 255, 0.08);\n    pointer-events: none;\n    display: none;\n    transition: all 0.1s ease;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8);\n    border-radius: 2px;\n  ";
+
+  // 创建选中节点的常驻高亮框（实线边框）
+  var selectedBox = document.createElement("div");
+  selectedBox.id = "iframe-selected-box";
+  selectedBox.style.cssText = "\n    position: absolute;\n    border: 2px solid #007AFF;\n    pointer-events: none;\n    display: none;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 8px rgba(255, 107, 53, 0.4);\n    border-radius: 2px;\n    z-index: 1000000;\n  ";
+
+  // 创建悬停标签显示
+  var tagLabel = document.createElement("div");
+  tagLabel.id = "iframe-tag-label";
+  tagLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 2px 6px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 2px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000001;\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);\n    font-weight: 500;\n  ";
+
+  // 创建选中节点标签
+  var selectedLabel = document.createElement("div");
+  selectedLabel.id = "iframe-selected-label";
+  selectedLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 3px 8px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 3px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000002;\n    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);\n    font-weight: 600;\n  ";
+  overlay.appendChild(highlightBox);
+  overlay.appendChild(selectedBox);
+  overlay.appendChild(tagLabel);
+  overlay.appendChild(selectedLabel);
+  document.body.appendChild(overlay);
+
+  // 存储当前选中的元素
+  var selectedElement = null;
+  var highlightEnabled = false;
+
+  // 更新选中元素的高亮显示
+  function updateSelectedHighlight(element) {
+    console.log("updateSelectedHighlight called with:", element);
+    if (!element) {
+      selectedBox.style.display = "none";
+      selectedLabel.style.display = "none";
+      selectedElement = null;
+      console.log("Cleared selected highlight");
+      return;
+    }
+    selectedElement = element;
+    var rect = element.getBoundingClientRect();
+    console.log("Selected element rect:", rect);
+
+    // 更新选中高亮框位置
+    selectedBox.style.display = "block";
+    selectedBox.style.left = "".concat(rect.left - 2, "px");
+    selectedBox.style.top = "".concat(rect.top - 2, "px");
+    selectedBox.style.width = "".concat(rect.width + 4, "px");
+    selectedBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新选中标签位置和内容
+    selectedLabel.style.display = "block";
+    selectedLabel.textContent = "\u2713 <".concat(element.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 28;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 5) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    var labelWidth = selectedLabel.offsetWidth || 100; // 预估宽度
+    if (labelLeft + labelWidth > window.innerWidth - 10) {
+      labelLeft = window.innerWidth - labelWidth - 10;
+    }
+    selectedLabel.style.left = "".concat(Math.max(5, labelLeft), "px");
+    selectedLabel.style.top = "".concat(labelTop, "px");
+    console.log("Selected highlight positioned at:", {
+      left: selectedBox.style.left,
+      top: selectedBox.style.top,
+      width: selectedBox.style.width,
+      height: selectedBox.style.height
+    });
+  }
+  function getElementSelector(element) {
+    if (!(element instanceof Element)) throw new Error('Argument must be a DOM element');
+    var segments = [];
+    var current = element;
+    while (current !== document.documentElement) {
+      var selector = '';
+      // 优先检查唯一ID
+      if (current.id && document.querySelectorAll("#".concat(current.id)).length === 1) {
+        segments.unshift("#".concat(current.id));
+        break; // ID唯一，无需继续向上
+      }
+
+      // 生成类名选择器（取第一个有效类名）
+      var classes = Array.from(current.classList).filter(function (c) {
+        return !c.startsWith('js-');
+      });
+      var className = classes.length > 0 ? ".".concat(classes[0]) : '';
+
+      // 生成位置索引（nth-child）
+      var tag = current.tagName.toLowerCase();
+      if (!className) {
+        var siblings = Array.from(current.parentNode.children);
+        var index = siblings.findIndex(function (el) {
+          return el === current;
+        }) + 1;
+        selector = "".concat(tag, ":nth-child(").concat(index, ")");
+      } else {
+        selector = className;
+      }
+      segments.unshift(selector);
+      current = current.parentElement;
+    }
+
+    // 处理根元素
+    if (current === document.documentElement) {
+      segments.unshift('html');
+    }
+    return segments.join(' > ');
+  }
+
+  // 获取元素文本内容
+  function getElementText(element) {
+    var _element$textContent;
+    if (element.tagName === "INPUT") {
+      return element.value || element.placeholder || "";
+    }
+    if (element.tagName === "TEXTAREA") {
+      return element.value || element.placeholder || "";
+    }
+    var text = ((_element$textContent = element.textContent) === null || _element$textContent === void 0 ? void 0 : _element$textContent.trim()) || "";
+    return text.length > 50 ? text.substring(0, 50) + "..." : text;
+  }
+
+  // 获取元素属性信息
+  function getElementAttributes(element) {
+    var attrs = {};
+    for (var i = 0; i < element.attributes.length; i++) {
+      var attr = element.attributes[i];
+      attrs[attr.name] = attr.value;
+    }
+    return attrs;
+  }
+
+  // 鼠标悬停事件处理
+  function handleMouseOver(e) {
+    if (!highlightEnabled) return;
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免高亮 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 如果是已选中的元素，不显示悬停高亮
+    if (target === selectedElement) {
+      highlightBox.style.display = "none";
+      tagLabel.style.display = "none";
+      return;
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+
+    // 更新悬停高亮框位置
+    highlightBox.style.display = "block";
+    highlightBox.style.left = "".concat(rect.left - 2, "px");
+    highlightBox.style.top = "".concat(rect.top - 2, "px");
+    highlightBox.style.width = "".concat(rect.width + 4, "px");
+    highlightBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新标签位置和内容
+    tagLabel.style.display = "block";
+    tagLabel.textContent = "<".concat(target.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 22;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 0) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    if (labelLeft + tagLabel.offsetWidth > window.innerWidth) {
+      labelLeft = window.innerWidth - tagLabel.offsetWidth - 5;
+    }
+    tagLabel.style.left = "".concat(Math.max(0, labelLeft), "px");
+    tagLabel.style.top = "".concat(labelTop, "px");
+
+    // 发送消息到父窗口
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 鼠标离开事件处理
+  function handleMouseOut(e) {
+    if (!highlightEnabled) return;
+    var relatedTarget = e.relatedTarget;
+
+    // 如果鼠标移动到高亮相关元素上，不隐藏高亮
+    if (relatedTarget && (relatedTarget === highlightBox || relatedTarget === tagLabel || relatedTarget === overlay || relatedTarget === selectedBox || relatedTarget === selectedLabel)) {
+      return;
+    }
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: null,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 点击事件处理
+  function handleClick(e) {
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免处理 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 检查是否是交互元素，这些元素需要保留默认行为
+    var isInteractiveElement = ['input', 'textarea', 'select', 'button', 'a'].includes(target.tagName.toLowerCase());
+
+    // 如果高亮功能启用，对于非交互元素阻止默认行为和事件传播
+    if (highlightEnabled) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+    console.log("Element clicked:", {
+      tagName: target.tagName,
+      selector: selector,
+      rect: rect
+    });
+
+    // 立即更新选中高亮
+    updateSelectedHighlight(target);
+
+    // 隐藏悬停高亮，因为现在是选中状态
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-click",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 监听来自父窗口的消息
+  function handleParentMessage(event) {
+    console.log("Received message from parent:", event.data);
+    if (event.data.type === "iframe-highlight-toggle") {
+      var enabled = event.data.enabled;
+      console.log("Highlight toggle:", enabled);
+      if (enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "enable-iframe-highlight") {
+      console.log("Enable iframe highlight");
+      enableHighlight();
+    } else if (event.data.type === "disable-iframe-highlight") {
+      console.log("Disable iframe highlight");
+      disableHighlight();
+    } else if (event.data.type === "toggle-iframe-highlight") {
+      var _enabled = event.data.enabled !== undefined ? event.data.enabled : !highlightEnabled;
+      console.log("Toggle iframe highlight to:", _enabled);
+      if (_enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "update-selected-element") {
+      var selector = event.data.selector;
+      console.log("Update selected element with selector:", selector);
+      if (selector) {
+        try {
+          var element = document.querySelector(selector);
+          console.log("Found element by selector:", element);
+          updateSelectedHighlight(element);
+        } catch (error) {
+          console.warn("Failed to select element:", error);
+          updateSelectedHighlight(null);
+        }
+      } else {
+        updateSelectedHighlight(null);
+      }
+    } else if (event.data.type === "clear-selected-element") {
+      console.log("Clear selected element");
+      updateSelectedHighlight(null);
+    }
+  }
+
+  // 启用高亮功能
+  function enableHighlight() {
+    console.log("Enabling highlight");
+    document.addEventListener("mouseover", handleMouseOver, true);
+    document.addEventListener("mouseout", handleMouseOut, true);
+    document.addEventListener("click", handleClick, true);
+    highlightEnabled = true;
+    overlay.style.display = "block";
+  }
+
+  // 禁用高亮功能
+  function disableHighlight() {
+    console.log("Disabling highlight");
+    highlightEnabled = false;
+    // 保持事件监听器，但通过 highlightEnabled 变量控制行为
+    // 这样可以保留选中状态的显示
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    // 不隐藏 selectedBox 和 selectedLabel，保留选中状态
+  }
+
+  // 完全禁用高亮功能（移除所有监听器）
+  function fullyDisableHighlight() {
+    console.log("Fully disabling highlight");
+    highlightEnabled = false;
+    document.removeEventListener("mouseover", handleMouseOver, true);
+    document.removeEventListener("mouseout", handleMouseOut, true);
+    document.removeEventListener("click", handleClick, true);
+    overlay.style.display = "none";
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    selectedBox.style.display = "none";
+    selectedLabel.style.display = "none";
+  }
+
+  // 添加事件监听
+  enableHighlight();
+  window.addEventListener("message", handleParentMessage);
+
+  // 暴露全局函数供外部调用
+  window.__iframeHighlightControl = {
+    enable: enableHighlight,
+    disable: disableHighlight,
+    fullyDisable: fullyDisableHighlight,
+    isEnabled: function isEnabled() {
+      return highlightEnabled;
+    },
+    getSelectedElement: function getSelectedElement() {
+      return selectedElement;
+    },
+    updateSelected: updateSelectedHighlight,
+    // 通过消息发送开关控制
+    sendToggleMessage: function sendToggleMessage(enabled) {
+      window.parent.postMessage({
+        type: 'iframe-highlight-status',
+        enabled: enabled || highlightEnabled,
+        source: 'iframe-highlight-injector'
+      }, '*');
+    }
+  };
+
+  // 通知父窗口脚本已加载
+  try {
+    window.parent.postMessage({
+      type: "iframe-highlight-ready",
+      data: {
+        url: window.location.href,
+        userAgent: navigator.userAgent,
+        timestamp: Date.now()
+      },
+      source: "iframe-highlight-injector"
+    }, "*");
+  } catch (error) {
+    console.warn("无法发送就绪消息到父窗口:", error);
+  }
+
+  // 清理函数
+  window.__iframeHighlightCleanup = function () {
+    fullyDisableHighlight();
+    window.removeEventListener("message", handleParentMessage);
+    if (overlay.parentElement) {
+      overlay.parentElement.removeChild(overlay);
+    }
+    delete window.__iframeHighlightInitialized;
+    delete window.__iframeHighlightCleanup;
+  };
+})();
+
+</script>
+</body>
+</html>
